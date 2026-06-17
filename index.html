@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mind the Machine — Go AI-Native</title>
+  <meta name="description" content="Help your company go from manual and analog to AI-native. Build virtual C-suites, modernize legacy systems, and reskill your workforce. Tune in to the Mind the Machine podcast." />
+  <meta name="theme-color" content="#0A0A0A" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Mind the Machine — Go AI-Native" />
+  <meta property="og:description" content="From analog to AI-native. Build virtual C-suites, modernize legacy systems, reskill your workforce." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230A0A0A'/><rect x='30' y='30' width='40' height='40' rx='8' fill='%23FFE000'/></svg>" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="brand" aria-label="Mind the Machine home">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__text">MIND&nbsp;THE&nbsp;MACHINE</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#shift">The Shift</a>
+        <a href="#csuite">Virtual C-Suite</a>
+        <a href="#stages">The Process</a>
+        <a href="#topics">Topics</a>
+        <a href="#resources">Resources</a>
+      </nav>
+      <a href="#podcast" class="btn btn--pill">▶ The Podcast</a>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <p class="eyebrow">AI-NATIVE TRANSFORMATION · STRATEGY · PODCAST</p>
+      <h1 class="hero__title">
+        Go from <span class="strike">manual&nbsp;&amp;&nbsp;analog</span>
+        <br />to <span class="hl">fully AI-native.</span>
+      </h1>
+      <p class="hero__lede">
+        We help companies rebuild the way they run — back office, front line, and
+        the people in between. Stand up a <strong>virtual C-suite</strong>, retire the
+        legacy systems holding you back, and turn your workforce into the ones who
+        <em>mind the machine</em>.
+      </p>
+      <div class="hero__cta">
+        <a href="#demo" class="btn btn--solid">See the transformation ↓</a>
+        <a href="#podcast" class="btn btn--ghost">▶ Listen to the podcast</a>
+      </div>
+      <ul class="hero__ticker" aria-label="At a glance">
+        <li><b>$2.6–4.4T</b><span>annual value gen-AI could add<sup><a href="#sources">1</a></sup></span></li>
+        <li><b>78%</b><span>of orgs now use AI<sup><a href="#sources">2</a></sup></span></li>
+        <li><b>~70%</b><span>of IT budgets spent maintaining legacy<sup><a href="#sources">3</a></sup></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== INTERACTIVE BEFORE / AFTER ===================== -->
+  <section class="demo" id="demo">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow eyebrow--dark">SEE IT IN REAL TIME</p>
+        <h2>Flip the switch.<br /><span class="hl">Watch analog become connected.</span></h2>
+        <p class="section-sub">
+          The same business — two operating systems. Drag the handle or hit the toggle
+          to move a company from disconnected, manual work to one intelligent,
+          connected interface.
+        </p>
+      </div>
+
+      <!-- Toggle control -->
+      <div class="toggle-row">
+        <span class="toggle-label" data-state="before">Analog &amp; Manual</span>
+        <button class="switch" id="modeSwitch" role="switch" aria-checked="false" aria-label="Toggle between analog and AI-native">
+          <span class="switch__thumb"></span>
+        </button>
+        <span class="toggle-label is-muted" data-state="after">AI-Native &amp; Connected</span>
+      </div>
+
+      <!-- Comparison stage -->
+      <div class="stage" id="stage">
+        <div class="stage__panel stage__panel--after" aria-hidden="true">
+          <!-- AFTER illustration injected via include below -->
+          <div class="illus illus--after" id="illusAfter"></div>
+        </div>
+        <div class="stage__panel stage__panel--before" id="beforePanel">
+          <div class="illus illus--before" id="illusBefore"></div>
+        </div>
+        <div class="stage__handle" id="stageHandle" role="slider" aria-label="Reveal AI-native view" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+          <span class="stage__grip">⇄</span>
+        </div>
+      </div>
+      <p class="stage__hint">Drag the divider ←→ &nbsp;·&nbsp; or use the toggle above</p>
+    </div>
+  </section>
+
+  <!-- ===================== THE SHIFT / EVIDENCE ===================== -->
+  <section class="shift" id="shift">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow eyebrow--dark">THE EVIDENCE</p>
+        <h2>Companies aren't tweaking legacy.<br /><span class="hl">They're leaving it behind.</span></h2>
+        <p class="section-sub">
+          This isn't hype — it's a balance-sheet decision. The cost of standing still is
+          now bigger than the cost of change. The numbers below are drawn from major
+          industry research; see <a href="#sources">sources</a>.
+        </p>
+      </div>
+
+      <div class="stat-grid">
+        <article class="stat-card">
+          <div class="stat-card__num" data-count="78" data-suffix="%">0%</div>
+          <h3>Adoption crossed the tipping point</h3>
+          <p>Share of organizations using AI in at least one function — up sharply year over year.<sup><a href="#sources">2</a></sup></p>
+        </article>
+        <article class="stat-card stat-card--accent">
+          <div class="stat-card__num">$3.70</div>
+          <h3>Returned for every $1 in AI</h3>
+          <p>Average ROI reported by enterprises deploying generative AI.<sup><a href="#sources">4</a></sup></p>
+        </article>
+        <article class="stat-card">
+          <div class="stat-card__num" data-count="70" data-suffix="%">0%</div>
+          <h3>Of IT spend trapped in upkeep</h3>
+          <p>Typical share of technology budgets consumed just keeping legacy systems alive.<sup><a href="#sources">3</a></sup></p>
+        </article>
+        <article class="stat-card">
+          <div class="stat-card__num" data-count="44" data-suffix="%">0%</div>
+          <h3>Of worker skills disrupted</h3>
+          <p>Core skills expected to change by 2027 — reskilling is now a core strategy, not HR's side project.<sup><a href="#sources">5</a></sup></p>
+        </article>
+        <article class="stat-card stat-card--dark">
+          <div class="stat-card__num" data-count="80" data-suffix="%">0%</div>
+          <h3>Of enterprises, AI-equipped by 2026</h3>
+          <p>Forecast share that will have deployed generative-AI APIs, models, or apps in production.<sup><a href="#sources">6</a></sup></p>
+        </article>
+        <article class="stat-card">
+          <div class="stat-card__num" data-count="92" data-suffix="%">0%</div>
+          <h3>Plan to invest more</h3>
+          <p>Companies planning to increase AI investment over the next three years.<sup><a href="#sources">7</a></sup></p>
+        </article>
+      </div>
+
+      <p class="micro-note">
+        Figures are rounded and drawn from widely cited 2023–2025 research (McKinsey, Stanford HAI,
+        Gartner, IDC, WEF). Treat them as directional — verify the latest before quoting in a deck.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== VIRTUAL C-SUITE ===================== -->
+  <section class="csuite" id="csuite">
+    <div class="container">
+      <div class="section-head section-head--left">
+        <p class="eyebrow eyebrow--dark">THE BIG IDEA</p>
+        <h2>Build a <span class="hl">virtual C-suite</span> that never sleeps.</h2>
+        <p class="section-sub">
+          Not chatbots bolted onto old workflows — a coordinated team of AI agents that
+          reason, plan, and execute alongside your humans. Each one owns a domain. Together
+          they give a 12-person company the leverage of a 200-person one.
+        </p>
+      </div>
+
+      <div class="csuite-grid">
+        <article class="exec-card">
+          <span class="exec-card__role">AI&nbsp;CFO</span>
+          <h3>Sees the money in real time</h3>
+          <p>Live cash position, scenario modeling, anomaly alerts, and board-ready narratives — drafted before you ask.</p>
+        </article>
+        <article class="exec-card">
+          <span class="exec-card__role">AI&nbsp;CMO</span>
+          <h3>Markets at the speed of feedback</h3>
+          <p>Campaign drafts, audience research, and channel analytics that compound every week instead of every quarter.</p>
+        </article>
+        <article class="exec-card">
+          <span class="exec-card__role">AI&nbsp;COO</span>
+          <h3>Runs the operating rhythm</h3>
+          <p>Connects the systems that used to live in spreadsheets and inboxes into one accountable workflow.</p>
+        </article>
+        <article class="exec-card">
+          <span class="exec-card__role">AI&nbsp;CHRO</span>
+          <h3>Grows the people</h3>
+          <p>Personalized upskilling paths, onboarding, and knowledge that turns tribal know-how into a shared brain.</p>
+        </article>
+        <article class="exec-card">
+          <span class="exec-card__role">AI&nbsp;CTO</span>
+          <h3>Ships and secures</h3>
+          <p>From idea to working software faster, with guardrails, documentation, and review built into the loop.</p>
+        </article>
+        <article class="exec-card exec-card--human">
+          <span class="exec-card__role">YOU</span>
+          <h3>Mind the machine</h3>
+          <p>Humans set direction, taste, and ethics. The agents do the reps. That partnership is the whole game.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== THE STAGING PROCESS ===================== -->
+  <section class="stages" id="stages">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">THE STAGING PROCESS</p>
+        <h2>How a company actually <span class="hl">goes native</span>.</h2>
+        <p class="section-sub section-sub--light">
+          Transformation isn't a big-bang rip-and-replace. It's five deliberate stages —
+          each one shipping value before the next begins.
+        </p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item">
+          <div class="timeline__num">01</div>
+          <div class="timeline__body">
+            <h3>Map &amp; Audit</h3>
+            <p>Inventory every manual workflow, legacy system, and spreadsheet. Find where time, money, and data leak today.</p>
+            <span class="timeline__tag">Weeks 1–2</span>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__num">02</div>
+          <div class="timeline__body">
+            <h3>Connect the Data</h3>
+            <p>Wire the disconnected systems into one source of truth. No intelligence is possible until the data can talk.</p>
+            <span class="timeline__tag">Weeks 3–6</span>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__num">03</div>
+          <div class="timeline__body">
+            <h3>Pilot an Agent</h3>
+            <p>Pick one painful, high-volume process. Deploy a single AI agent, measure it, and earn trust with a real win.</p>
+            <span class="timeline__tag">Weeks 6–10</span>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__num">04</div>
+          <div class="timeline__body">
+            <h3>Stand Up the C-Suite</h3>
+            <p>Scale from one agent to a coordinated team. Add governance, guardrails, and human review at every handoff.</p>
+            <span class="timeline__tag">Quarter 2</span>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__num">05</div>
+          <div class="timeline__body">
+            <h3>Reskill &amp; Compound</h3>
+            <p>Train every employee to direct the machine. The organization now improves weekly — and the moat keeps widening.</p>
+            <span class="timeline__tag">Ongoing</span>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===================== STRATEGY: THREE FRONTS ===================== -->
+  <section class="strategy" id="strategy">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow eyebrow--dark">THE STRATEGY</p>
+        <h2>AI-native means winning on <span class="hl">three fronts at once</span>.</h2>
+        <p class="section-sub">
+          Most companies automate the back office and stop. The ones who break away move
+          on the back end, the consumer, and the workforce — together.
+        </p>
+      </div>
+
+      <div class="fronts">
+        <article class="front">
+          <div class="front__icon">⚙️</div>
+          <h3>The Back End</h3>
+          <p class="front__lead">Make the business run itself.</p>
+          <ul>
+            <li>Replace brittle legacy with modular, API-first systems</li>
+            <li>One connected data layer feeding every agent</li>
+            <li>Agents owning finance, ops, and reporting loops</li>
+            <li>Security &amp; governance designed in, not bolted on</li>
+          </ul>
+        </article>
+        <article class="front front--mid">
+          <div class="front__icon">✦</div>
+          <h3>The Consumer</h3>
+          <p class="front__lead">Make every customer feel known.</p>
+          <ul>
+            <li>Personalization at the level of one, at scale</li>
+            <li>24/7 intelligent support that actually resolves</li>
+            <li>Products that learn and improve from real usage</li>
+            <li>Speed-to-value measured in days, not quarters</li>
+          </ul>
+        </article>
+        <article class="front">
+          <div class="front__icon">🎓</div>
+          <h3>The Workforce</h3>
+          <p class="front__lead">Make your people irreplaceable.</p>
+          <ul>
+            <li>Role-by-role AI fluency, not one-off workshops</li>
+            <li>Everyone learns to direct, verify, and trust agents</li>
+            <li>Tribal knowledge captured into a shared brain</li>
+            <li>Career paths that grow with the machine, not against it</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TOPICS ===================== -->
+  <section class="topics" id="topics">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">ON THE SHOW &amp; IN THE WORK</p>
+        <h2>The <span class="hl">topics</span> we go deep on.</h2>
+        <p class="section-sub section-sub--light">Every episode and engagement maps to one of these themes.</p>
+      </div>
+
+      <div class="topic-grid">
+        <span class="topic-chip">Building a Virtual C-Suite</span>
+        <span class="topic-chip">Retiring Legacy Systems</span>
+        <span class="topic-chip">AI Agents &amp; Orchestration</span>
+        <span class="topic-chip">Data as the Foundation</span>
+        <span class="topic-chip">Workforce Reskilling</span>
+        <span class="topic-chip">AI Governance &amp; Trust</span>
+        <span class="topic-chip">Consumer-Facing AI</span>
+        <span class="topic-chip">Measuring AI ROI</span>
+        <span class="topic-chip">Change Management</span>
+        <span class="topic-chip">Human + Machine Teaming</span>
+        <span class="topic-chip">From Pilot to Production</span>
+        <span class="topic-chip">The Ethics of Automation</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PODCAST CTA ===================== -->
+  <section class="podcast" id="podcast">
+    <div class="container podcast__inner">
+      <div class="podcast__art" aria-hidden="true">
+        <span class="podcast__wave"></span>
+        <span class="podcast__play">▶</span>
+      </div>
+      <div class="podcast__copy">
+        <p class="eyebrow">THE PODCAST</p>
+        <h2>Mind the Machine</h2>
+        <p class="podcast__lede">
+          Conversations on building AI-native companies — the strategy, the
+          stumbles, and the operators getting it right. New episodes, no fluff.
+        </p>
+        <div class="podcast__links">
+          <a href="#" class="btn btn--solid" data-podcast="apple">Apple Podcasts</a>
+          <a href="#" class="btn btn--ghost-light" data-podcast="spotify">Spotify</a>
+          <a href="#" class="btn btn--ghost-light" data-podcast="youtube">YouTube</a>
+          <a href="#" class="btn btn--ghost-light" data-podcast="rss">RSS</a>
+        </div>
+        <p class="podcast__note">Replace the <code>#</code> links with your real show URLs in <code>index.html</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESOURCES ===================== -->
+  <section class="resources" id="resources">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow eyebrow--dark">FREE TO LEARN</p>
+        <h2>Start learning <span class="hl">today</span> — for free.</h2>
+        <p class="section-sub">
+          A curated shelf of the best free resources for going AI-native. No gate, no
+          email wall. Open a tab and go.
+        </p>
+      </div>
+
+      <div class="res-grid">
+        <a class="res-card" href="https://www.elementsofai.com/" target="_blank" rel="noopener">
+          <span class="res-card__kind">COURSE</span>
+          <h3>Elements of AI</h3>
+          <p>A free, plain-language intro to AI for everyone on your team. Perfect first step for non-technical staff.</p>
+          <span class="res-card__go">Open →</span>
+        </a>
+        <a class="res-card" href="https://www.anthropic.com/learn" target="_blank" rel="noopener">
+          <span class="res-card__kind">SKILLS</span>
+          <h3>Anthropic Learn &amp; Cookbook</h3>
+          <p>Guides and recipes for building with Claude — from first prompt to production agents.</p>
+          <span class="res-card__go">Open →</span>
+        </a>
+        <a class="res-card" href="https://hai.stanford.edu/ai-index" target="_blank" rel="noopener">
+          <span class="res-card__kind">RESEARCH</span>
+          <h3>Stanford AI Index</h3>
+          <p>The most-cited annual report on the real state of AI — data you can put in a board deck.</p>
+          <span class="res-card__go">Open →</span>
+        </a>
+        <a class="res-card" href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener">
+          <span class="res-card__kind">REPORT</span>
+          <h3>McKinsey: State of AI</h3>
+          <p>Annual survey of how companies actually adopt AI and where the value lands.</p>
+          <span class="res-card__go">Open →</span>
+        </a>
+        <a class="res-card" href="https://www.deeplearning.ai/" target="_blank" rel="noopener">
+          <span class="res-card__kind">COURSES</span>
+          <h3>DeepLearning.AI</h3>
+          <p>Free short courses on prompting, agents, and applied AI — great for upskilling builders.</p>
+          <span class="res-card__go">Open →</span>
+        </a>
+        <a class="res-card" href="https://www.weforum.org/publications/the-future-of-jobs-report-2023/" target="_blank" rel="noopener">
+          <span class="res-card__kind">REPORT</span>
+          <h3>WEF: Future of Jobs</h3>
+          <p>The definitive read on how work and skills are changing — and what to reskill for.</p>
+          <span class="res-card__go">Open →</span>
+        </a>
+      </div>
+      <p class="micro-note">Links open in a new tab and point to third-party sites. Swap, add, or reorder freely.</p>
+    </div>
+  </section>
+
+  <!-- ===================== FINAL CTA ===================== -->
+  <section class="final-cta">
+    <div class="container final-cta__inner">
+      <h2>Your competitors are already <span class="hl">leaving analog behind.</span></h2>
+      <p>Let's map your path from manual to AI-native — and put a virtual C-suite to work for you.</p>
+      <div class="final-cta__btns">
+        <a href="mailto:hello@mindthemachine.ai" class="btn btn--solid btn--lg">Start the conversation</a>
+        <a href="#podcast" class="btn btn--ghost-light btn--lg">▶ Hear the podcast first</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOURCES ===================== -->
+  <section class="sources" id="sources">
+    <div class="container">
+      <h2 class="sources__title">Sources &amp; notes</h2>
+      <ol class="sources__list">
+        <li>McKinsey Global Institute, <em>The economic potential of generative AI</em> (2023) — est. $2.6–4.4T added annually.</li>
+        <li>McKinsey, <em>The State of AI</em> (2024) — ~78% of organizations report using AI in at least one business function.</li>
+        <li>Widely cited industry estimates (Gartner / Deloitte / US GAO) that 60–80% of IT budgets go to maintaining existing/legacy systems.</li>
+        <li>IDC / Microsoft, <em>Business Opportunity of AI</em> (2024) — avg. ~$3.70 returned per $1 invested in generative AI.</li>
+        <li>World Economic Forum, <em>Future of Jobs Report</em> (2023) — ~44% of workers' core skills expected to be disrupted by 2027.</li>
+        <li>Gartner forecast — by 2026, &gt;80% of enterprises will have used generative-AI APIs/models or deployed gen-AI apps in production.</li>
+        <li>Illustrative of multiple 2024–2025 executive surveys (e.g., McKinsey, Deloitte) showing a large majority plan to increase AI investment.</li>
+      </ol>
+      <p class="micro-note">These figures are directional and paraphrased from public research. Confirm the latest published numbers before using them in formal materials.</p>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__text">MIND THE MACHINE</span>
+        <p>From analog to AI-native.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#shift">The Shift</a>
+        <a href="#csuite">Virtual C-Suite</a>
+        <a href="#stages">The Process</a>
+        <a href="#strategy">Strategy</a>
+        <a href="#resources">Resources</a>
+        <a href="#podcast">Podcast</a>
+      </nav>
+      <p class="footer__legal">© <span id="year"></span> Mind the Machine. Built to be edited — make it yours.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
